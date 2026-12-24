@@ -1,12 +1,18 @@
 {
+  "id": "/",
   "name": "EchoLingo",
   "short_name": "EchoLingo",
   "description": "تمرین شنیداری، ترجمه دو زبانه و شدوئینگ با ویدیوهای یوتیوب",
+  "lang": "fa",
+  "dir": "rtl",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "background_color": "#0d0e10",
   "theme_color": "#0d0e10",
   "orientation": "any",
+  "categories": ["education", "utilities"],
   "icons": [
     {
       "src": "/icon-192.png",
